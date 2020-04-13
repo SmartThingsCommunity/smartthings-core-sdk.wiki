@@ -18,7 +18,7 @@ The **Locations** endpoint supports the following commands:
 
 ## Examples
 
-```javascript
+```typescript
 const {SmartThingsClient, BearerTokenAuthenticator} = require('@smartthings/core-sdk')
 const client = new SmartThingsClient(new BearerTokenAuthenticator('{YOUR-PAT-TOKEN}'))
 
