@@ -1,1 +1,28 @@
-Welcome to the smartthings-core-sdk wiki!
+A Location is a user-defined geolocation such as "Home" or "Office". Locations are a way to group users and devices together to benefit from Automations.
+
+Locations can include hubs, devices, and Automations. Automations can consist of rules, scenes, and SmartApps. Automations allow control of the devices in a Location, the ability to monitor and receive notifications about what's happening at the Location, and more.
+
+A Location can be further organized into Rooms, such as "Kitchen" or "Bedroom".
+
+This article explains how your integration can use our API to create and manage Locations.
+
+The **Locations** endpoint supports the following commands:
+
+## Functions
+ 
+* **list** - Returns a list of all locations accessible by the user
+* **get** - Get the definition of a specific location.  Returns the UUID of the location.
+* **create** - Creates a location
+* **update** - Updates a location.   Requires the UUID of the location and the new location definition.
+* **delete** - Deletes a location and all of the devices and installed apps associated with it.  Requires the UUID of the location
+
+## Examples
+
+```json
+const {SmartThingsClient, BearerTokenAuthenticator} = require('@smartthings/core-sdk')
+const client = new SmartThingsClient(new BearerTokenAuthenticator('{YOUR-PAT-TOKEN}'))
+
+client.locations.list().then(locations => {
+    console.log(`Found ${locations.length} locations`)
+})
+```
