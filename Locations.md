@@ -1,6 +1,6 @@
 A Location is a user-defined geolocation such as "Home" or "Office". Locations are a way to group users and devices together to benefit from Automations.
 
-Locations can include hubs, devices, and Automations. Automations can consist of rules, scenes, and SmartApps. Automations allow control of the devices in a Location, the ability to monitor and receive notifications about what's happening at the Location, and more.
+Locations can include hubs, devices, and Automations. Automations allow control of the devices in a Location, the ability to monitor and receive notifications about what's happening at the Location, and more.
 
 A Location can be further organized into Rooms, such as "Kitchen" or "Bedroom".
 
@@ -18,10 +18,21 @@ The **Locations** endpoint supports the following commands:
 
 ## Examples
 
+First you need to import the SmartThings core SDK into your project.  You can import the project for NodeJS ES2015+.
+
+### NodeJS
 ```typescript
 const {SmartThingsClient, BearerTokenAuthenticator} = require('@smartthings/core-sdk')
-const client = new SmartThingsClient(new BearerTokenAuthenticator('{YOUR-PAT-TOKEN}'))
+```
+### E2015+
 
+```typescript
+const client = new SmartThingsClient(new BearerTokenAuthenticator('{YOUR-PAT-TOKEN}'))
+```
+
+Now that the project has been imported, you can get the list of locations as follows:
+
+```typescript
 client.locations.list().then(locations => {
     console.log(`Found ${locations.length} locations`)
 })
