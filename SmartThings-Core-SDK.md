@@ -61,10 +61,9 @@ and retry the original request.
 
 ### Endpoints
 
-* [apps](src/endpoint/apps.ts#L203) -- CRUD (Create, Read, Update, Delete) operations for SmartApps and API Access apps
+* [apps](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Apps) -- A SmartApp can be an AWS Lambda function or a WebHook endpoint.
 
-* [capabilities](src/endpoint/apps.ts#L111) -- Operations to read standard capability definitions as well as create and
-modify custom capabilities
+* [capabilities](src/endpoint/apps.ts#L111) -- Operations to read standard capability definitions as well as create and modify custom capabilities
 
 * [deviceProfiles](src/endpoint/deviceprofiles.ts#L49) -- CRUD operations for device profiles. Changes made with this
 API are currently not reflected in the Developer Workspace, so for the most part creating and modifying capabilities
