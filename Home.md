@@ -70,7 +70,7 @@ and retry the original request.
 * [devices](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Devices) -- Operations to access, control, create, update, and delete devices. These
 operations include the ability to query for device statue and send commands to devices.
 
-* [installedApps](src/endpoint/installedapps.ts#L324) -- CRUD operations for installed app instances. In most cases apps
+* [installedApps](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Installed-Apps) -- CRUD operations for installed app instances. In most cases apps
 are installed by users and these operations are not explicitly called, but they may be useful for creating developer
 tools and automating tests.
 
