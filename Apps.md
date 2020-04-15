@@ -7,7 +7,8 @@ The **Apps** endpoint supports the following commands:
 * **list** - Returns a list of all apps belonging to the user.
 * **get** - Returns a specific app.
 * **create** - Creates a new app.  Requires a SignatureType and whether or not confirmation is required (true / false).  For **WEBHOOK_SMART_APPs** the default SignatureType is **ST_PADLOCK**.  
-* **update** - Updates a an app.  Requires a UUID or the appName for the app and the new app definition.
+* **update** - Updates a an app.  
+     Requires a UUID or the appName for the app and the new app definition.
 * **getSettings** - Get the settings of an app.  Settings are string name / value pairs for optional use by the developer.
 * **updateSettings** - Update the settings of an app.  Settings are string nane / value pairs for optional use by the developer.  Requires the appId (UUID) or the appName unique name.
 * **updateSignatureType** - Update the SignatureType of an app.  The signature type determines what mechanism is used to verify the identity of endpoint apps. Requires the appId (UUID) or the appName unique name and the new signature type.
