@@ -63,11 +63,9 @@ and retry the original request.
 
 * [apps](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Apps) -- A SmartApp can be an AWS Lambda function or a WebHook endpoint.
 
-* [capabilities](src/endpoint/apps.ts#L111) -- Operations to read standard capability definitions as well as create and modify custom capabilities
+* [capabilities](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Capabilities) -- Operations to read standard capability definitions as well as create and modify custom capabilities
 
-* [deviceProfiles](src/endpoint/deviceprofiles.ts#L49) -- CRUD operations for device profiles. Changes made with this
-API are currently not reflected in the Developer Workspace, so for the most part creating and modifying capabilities
-should still be done there.
+* [deviceProfiles](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Device-Profiles) -- A device profile contains the components, capabilities, and metadata (ID, name, ownership, etc.) that define a SmartThings device. Capabilities define the features of the device, and capabilities are grouped into components.  Changes made with this API are currently not reflected in the Developer Workspace, so for the most part creating and modifying capabilities should still be done there.
 
 * [devices](src/endpoint/devices.ts#L205) -- Operations to access, control, create, update, and delete devices. These
 operations include the ability to query for device statue and send commands to devices.
