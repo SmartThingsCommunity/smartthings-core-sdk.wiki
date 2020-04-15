@@ -19,8 +19,8 @@ The **Apps** endpoint supports the following commands:
 * **updateSettings** - Update the settings of an app.  Settings are string name / value pairs for optional use by the developer.  
   Requires the appId (UUID) or the appName unique name.
 
-* **updateSignatureType** - Update the SignatureType of an app.  The signature type determines what mechanism is used to verify the identity of endpoint apps. 
-  Requires the appId (UUID) or the appName unique name and the new signature type.
+* **updateSignatureType** - Update the SignatureType of an app.  The signature type determines what mechanism is used to verify the identity of endpoint apps.
+Requires the appId (UUID) or the appName unique name and the new signature type.
 
 * **register** - Pings the targetUrl of the app to verify its existence.  Endpoint apps and API Access apps must be registered in order to receive events from SmartThings.
 
@@ -29,8 +29,8 @@ The **Apps** endpoint supports the following commands:
 
 * **updateOauth** - Updates the OAuth definiton for this ap.  Use this method to change the scopes or redirect URLs (for API access apps).  This method does not change the clientId or clientSecret of the app.  Requires the appId (UUID) or the appName unique name and the new OAuth definition.
 
-* **regenerateOauth** - Regenerate clientId and clientSecret for this app.  Note that this operation will result in any currently authorized installed app instances to need to be re-authorized to make calls to SmartThings. 
-   Requires the appId (UUID) or the appName unique name and the new OAuth definition.
+* **regenerateOauth** - Regenerate clientId and clientSecret for this app.  Note that this operation will result in any currently authorized installed app instances to need to be re-authorized to make calls to SmartThings.
+Requires the appId (UUID) or the appName unique name and the new OAuth definition.
 
 * **delete** - Deletes the specified app.  
   Requires the appId (UUID) or the appName unique name.
