@@ -10,11 +10,15 @@ The **Locations** endpoint supports the following commands:
 
 ## Functions
  
-* **list** - Returns a list of all locations accessible by the user
+* **list** - Returns a list of all locations accessible by the user.
+
 * **get** - Get the definition of a specific location.  Returns the UUID of the location.
-* **create** - Creates a location
+
+* **create** - Creates a location.
+
 * **update** - Updates a location.   Requires the UUID of the location and the new location definition.
-* **delete** - Deletes a location and all of the devices and installed apps associated with it.  Requires the UUID of the location
+
+* **delete** - Deletes a location and all of the devices and installed apps associated with it.  **Requires** the UUID of the location
 
 ## Examples
 
