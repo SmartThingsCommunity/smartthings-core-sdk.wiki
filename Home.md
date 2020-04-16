@@ -81,7 +81,7 @@ clients.
 
 * [rooms](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Rooms) -- Operations related to **Rooms**.  Rooms are a grouping of devices within a location.  
 
-* [rules](src/endpoint/rules.ts#L275) -- CRUD operations for rules along with the ability to execute a rule.
+* [rules](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Rules) -- Operations for working with Rules.  Rules allow you to create automations that can operate on SmartThings connected devices.
 
 * [scenes](src/endpoint/scenes.ts#L56) -- Operations to list and execute scenes. Currently does not support the creation
 and updating of scenes.
