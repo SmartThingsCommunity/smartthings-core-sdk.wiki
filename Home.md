@@ -74,10 +74,9 @@ operations include the ability to query for device statue and send commands to d
 
 * [locations](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Locations) -- Locations can include hubs, devices, and Automations. Automations allow control of the devices in a Location, the ability to monitor and receive notifications about what's happening at the Location, and more.
 
-* [modes](src/endpoint/locations.ts#L26) -- CRUD operations for modes along with the ability to change the current mode
-of a location.
+* [modes](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Modes) -- Operations to change the current **mode** of a location.
 
-* [notifications](src/endpoint/notifications.ts#L83) -- Operations to send push notifications to SmartThings mobile app
+* [notifications](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Notifications3) -- Operations to send push notifications to SmartThings mobile app
 clients.
 
 * [rooms](src/endpoint/rooms.ts#L26) -- CRUD operations for rooms along with the ability to query for the devices in
