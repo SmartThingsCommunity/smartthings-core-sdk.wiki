@@ -16,7 +16,7 @@ The **Locations** endpoint supports the following commands:
 
 * **create** - Creates a location.
 
-* **update** - Updates a location.   Requires the UUID of the location and the new location definition.
+* **update** - Updates a location.   **Requires** the UUID of the location and the new location definition.
 
 * **delete** - Deletes a location and all of the devices and installed apps associated with it.  **Requires** the UUID of the location
 
