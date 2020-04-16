@@ -4,7 +4,7 @@ There are three kinds of devices that are supported on the SmartThings ecosystem
 
 * **list** - Returns a list of device matching the query options or all devices accessible by the user if no options are specified.  **Options** for the query are capability, capabilities, locationId, deviceId.  These can be single values or arrays.
 
-* **get** - Returns a description of the specified device.  *Requires** the UUID of the device.
+* **get** - Returns a description of the specified device.  **Requires** the UUID of the device.
 
 * **delete** - Deletes the specified device.  **Requires** the UUID of the device.
 
