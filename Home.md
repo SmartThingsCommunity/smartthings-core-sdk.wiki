@@ -83,16 +83,13 @@ clients.
 
 * [rules](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Rules) -- Operations for working with Rules.  Rules allow you to create automations that can operate on SmartThings connected devices.
 
-* [scenes](src/endpoint/scenes.ts#L56) -- Operations to list and execute scenes. Currently does not support the creation
-and updating of scenes.
+* [scenes](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Scenes) -- Operations to list and execute scenes.  Currently this endpoint does not support creating or updating scenes.
 
-* [schedules](src/endpoint/schedules.ts#L79) -- CRUD operations for schedules for use in SmartApps.
+* [schedules](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Schedules) -- Operations for schedules for use in SmartApps.
 
-* [schema](src/endpoint/schema.ts#L220) - CRUD operations for ST Schema connectors and installed instances, along with
-operations to list the devices owned by each installed instance.
+* [schema](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Schema) - Operations for ST Schema connectors and installed instances, along with operations to list the devices owned by each installed instance.
 
-* [services](src/endpoint/services.ts#L499) - Operations to query for and subscribe to location service data, currently
-consisting of current weather conditions, weather forecast, and air quality data.
+* [services](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Services) - Operations to query for and subscribe to location service data, currently consisting of current weather conditions, weather forecast, and air quality data.
 
 * [subscriptions](src/endpoint/subscriptions.ts#L213) -- Operations for subscribing to events, for use in SmartApps and
 API Access apps.
