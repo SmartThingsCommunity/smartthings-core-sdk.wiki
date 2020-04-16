@@ -79,8 +79,7 @@ operations include the ability to query for device statue and send commands to d
 * [notifications](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Notifications3) -- Operations to send push notifications to SmartThings mobile app
 clients.
 
-* [rooms](src/endpoint/rooms.ts#L26) -- CRUD operations for rooms along with the ability to query for the devices in
-a room.
+* [rooms](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Rooms) -- Operations related to **Rooms**.  Rooms are a grouping of devices within a location.  
 
 * [rules](src/endpoint/rules.ts#L275) -- CRUD operations for rules along with the ability to execute a rule.
 
