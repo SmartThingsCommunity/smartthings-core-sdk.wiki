@@ -91,5 +91,5 @@ clients.
 
 * [services](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Services) - Operations to query for and subscribe to location service data, currently consisting of current weather conditions, weather forecast, and air quality data.
 
-* [subscriptions](src/endpoint/subscriptions.ts#L213) -- Operations for subscribing to events, for use in SmartApps and
+* [subscriptions](https://github.com/SmartThingsCommunity/smartthings-core-sdk/wiki/Subscriptions) -- Operations for subscribing to events, for use in SmartApps and
 API Access apps.
