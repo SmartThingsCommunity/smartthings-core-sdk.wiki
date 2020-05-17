@@ -1,4 +1,12 @@
-A SmartApp can be an AWS Lambda function or a WebHook endpoint.
+You can develop a SmartApp either to integrate a cloud-connected device into SmartThings Cloud, or to create an Automation.
+
+## Cloud Connected Devices
+
+A cloud-connected device communicates to SmartThings Cloud through a third-party cloud and a Cloud Connector.  A SmartApp Connector is typically used for implementing certain advanced features or customizing your device onboarding UX.  You can see more information about Cloud connected devices [here.](https://smartthings.developer.samsung.com/docs/devices/smartapp/smartapp-connector.html)
+
+## Automations
+
+Automations allow a user to control their SmartThings ecosystem without manual intervention. An example of an Automation is a WebHook or AWS Lambda function that uses the SmartThings REST API to control and get status notifications from SmartThings devices.  You can learn more about Automations [here.](https://smartthings.developer.samsung.com/docs/smartapps/automation.html)
 
 The **Apps** endpoint supports the following commands:
 
