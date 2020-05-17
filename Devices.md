@@ -1,4 +1,13 @@
-There are three kinds of devices that are supported on the SmartThings ecosystem - Cloud-connected devices, hub-connected devices, and direct-connected devices.  
+There are three kinds of devices that are supported on the SmartThings ecosystem - Cloud-connected devices, hub-connected devices, and direct-connected devices.  To integrate a device with the SmartThings ecosystem, follow the steps below.
+
+1. Check out our SDKs and samples. 
+2. Build your device integration.
+3. For a cloud-connected integration, build a SmartThings Schema Connector or SmartApp Connector.
+4. For a device that uses a SmartThings-compatible hub, build a hub-connected integration.
+5. Test your device.
+6. Publish your device to make it available on the SmartThings app.
+
+You can find additional information about devices [here.](https://smartthings.developer.samsung.com/docs/devices/device-basics.html)
 
 ## Functions.
 
