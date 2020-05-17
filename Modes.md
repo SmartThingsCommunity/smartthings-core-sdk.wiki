@@ -1,4 +1,4 @@
-Operations to change the current **mode** of a location.
+Operations to change the current **mode** of a location. You can manage the mode as a part of the Rules API.  You can see more information about the Rules API [here.](https://smartthings.developer.samsung.com/docs/rules/overview.html)
 
 
 ## Functions
