@@ -1,4 +1,16 @@
-A Room is a grouping of devices in a Location.  For example, if a user has many connected devices at home, Rooms can further organize them into rooms like "Kitchen", "Office", and/or "Living Room."
+A Room is a grouping of devices in a Location.
+
+**NOTE** : A Location is the user-defined geolocation and primary organization of devices in a user account. See Locations.
+
+For example, if a user has many connected devices at home, Rooms can further organize them into a "Kitchen", "Office", and "Living Room".
+
+## Managing Rooms
+
+* Each Location can have up to 20 Rooms.
+* A Room can have up to 200 devices. This counts toward the device limit for the Location.
+* A Room is owned by its Location. The Location owner and all members invited to a Location can create/read/update/delete Rooms in the Location.
+
+More information can be found [here.](https://smartthings.developer.samsung.com/docs/locations/rooms.html)
 
 ## Functions
 
