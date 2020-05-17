@@ -1,4 +1,10 @@
-The SmartThings Schema is a specification for use in a cloud-connected device integration. It does not require using the SmartThings API.
+The [SmartThings Schema](https://smartthings.developer.samsung.com/docs/devices/smartthings-schema/schema-basics.html) is a specification for use in a cloud-connected device integration. It does not require using the SmartThings API.
+
+SmartThings Schema recognizes three interaction types.
+
+* Discovery: Return a list of devices.
+* State Refresh: Return the state of the devices.
+* Command: Issue commands to the device.
 
 ## Functions
 
