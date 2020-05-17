@@ -1,4 +1,4 @@
-The Rules API enables the developer to create automations, both simple and complex, that can operate on the SmartThings cloud. In a future release of the API, local execution of rules on the SmartThings hub will be supported, making rules a great choice for those looking to create fast, stable and secure automations.
+The [Rules API](https://smartthings.developer.samsung.com/docs/rules/overview.html) enables the developer to create automations, both simple and complex, that can operate on the SmartThings cloud. In a future release of the API, local execution of rules on the SmartThings hub will be supported, making rules a great choice for those looking to create fast, stable and secure automations.
 
 Using the Rules API the developer can create automations such as:
 
