@@ -4,6 +4,17 @@ Locations can include hubs, devices, and Automations. Automations allow control 
 
 A Location can be further organized into Rooms, such as "Kitchen" or "Bedroom".
 
+** Note **
+
+Be aware of the following requirements:
+
+* A user can belong to 10 Locations. This includes Locations they are invited to and Locations that they own.
+* Each Location can have up to 20 members, including the owner.
+* A Location can have up to 200 devices.
+* The SmartThings app creates the "My home" Location by default.
+
+Find more information about Locations [here.](https://smartthings.developer.samsung.com/docs/locations/locations-overview.html)
+
 This article explains how your integration can use our API to create and manage Locations.
 
 The **Locations** endpoint supports the following commands:
