@@ -3,6 +3,8 @@ Operations to change the current **mode** of a location. You can manage the mode
 
 ## Functions
 
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/locations.ts#L33)
+
 * **list** - Returns a list of all locations accessible by the user.
 
 * **get** - Get the definition of a specific location.  **Requires** the UUID of the location.
