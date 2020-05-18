@@ -6,6 +6,8 @@ A SmartApp creates subscriptions using the Subscriptions API.
 
 ## Functions 
 
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/subscriptions.ts#L213)
+
 * **list** - Returns a list of all the subscriptions for an installed app.  **Optional** the installedAppId UUID of the installed app.  
 
 * **get** - Gets the definition of a specific subscription for the specified installed app.  **Requires** name, the alphanumeric name of the subscription.  **Optional** the installedAppId UUID of the installed app.
