@@ -4,7 +4,7 @@ Locations can include hubs, devices, and Automations. Automations allow control 
 
 A Location can be further organized into Rooms, such as "Kitchen" or "Bedroom".
 
-** Note **
+**Note**
 
 Be aware of the following requirements:
 
@@ -21,6 +21,8 @@ The **Locations** endpoint supports the following commands:
 
 ## Functions
  
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/locations.ts#L33)
+
 * **list** - Returns a list of all locations accessible by the user.
 
 * **get** - Get the definition of a specific location.  Returns the UUID of the location.
