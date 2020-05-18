@@ -7,6 +7,8 @@ Two types of scheduled executions are supported:
 
 ## Functions
 
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/schedules.ts#L79)
+
 * **list** - Returns a list of schedules for an installed app.  **Requires** installedAppId UUID of the installed app.  If the client is configured with an installed app ID then this parameter is not needed.
 
 * **get** - Get a specific schedule.  **Requires** the alphanumeric name of the schedule.   **Requires** installedAppId UUID of the installed app.  If the client is configured with an installed app ID then this parameter is not needed.
