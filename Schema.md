@@ -8,6 +8,8 @@ SmartThings Schema recognizes three interaction types.
 
 ## Functions
 
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/schema.ts#L220)
+
 * **list** - Returns a list of all ST Schema C2C connectors belonging to the user.  
 
 * **get** - Returns a specific ST schema connector.  **Requires** the id of the "endpointApp" UUID of the connector, e.g. "viper_799ff3a0-8249-11e9-9bf1-b5c7d651c2c3"
