@@ -10,6 +10,8 @@ Using the Rules API the developer can create automations such as:
 
 ## Functions
 
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/rules.ts#L275)
+
 * **list** - List the rules for a location and the access token principal. The principal is the user in the case of a Personal Access Token (PAT) or the installed app in the case of a SmartApp token.  The rules belonging to one principal cannot see the rules belonging to another principal.  **Requires** the location UUID for the location.  If the client is configured with a location ID this parameter can be omitted.
 
 * **get** - Get a specific rule.  **Requires** the UUID of the rule and the UUID for the location.  If the client is configured with a location ID this parameter can be omitted.
