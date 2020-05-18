@@ -1,6 +1,6 @@
 A Room is a grouping of devices in a Location.
 
-**NOTE** : A Location is the user-defined geolocation and primary organization of devices in a user account. See Locations.
+**Note:** A Location is the user-defined geolocation and primary organization of devices in a user account. See Locations.
 
 For example, if a user has many connected devices at home, Rooms can further organize them into a "Kitchen", "Office", and "Living Room".
 
@@ -13,6 +13,8 @@ For example, if a user has many connected devices at home, Rooms can further org
 More information can be found [here.](https://smartthings.developer.samsung.com/docs/locations/rooms.html)
 
 ## Functions
+
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/rooms.ts#L26)
 
 * **list** - List the rooms in a location.
 
