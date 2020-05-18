@@ -8,6 +8,8 @@ Scenes do not have triggers; Automations do. Moreover, a Scene can be used as a 
 
 ## Functions
 
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/scenes.ts#L56)
+
 * **list** - Returns a list of scenes filtered by the specified options.  If a location ID is included in the options or the client has been configured with a location ID, then only the scenes in that location are returned.  If there is no locationId configured or specified, then the scenes in all locations accessible to the principal are returned.  **Optional** options parameter for filtering the location Id.
 
 * **get** - Get a specific scene.  **Requires** the UUID of the scene.
