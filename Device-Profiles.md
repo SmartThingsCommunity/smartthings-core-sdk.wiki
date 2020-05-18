@@ -6,6 +6,8 @@ You can create a device profile in Developer Workspace and associate it with an 
 
 ## Functions
 
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/deviceprofiles.ts#L46)
+
 * **list** - List all the device profiles belonging to the user.
 
 * **get** - Get the definition of a specific device profile.  **Requires** the  UUID of the device profile.
