@@ -12,6 +12,8 @@ The **Apps** endpoint supports the following commands:
 
 ## Functions
 
+**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/apps.ts#L203)
+
 * **list** - Returns a list of all apps belonging to the user.
 
 * **get** - Returns a specific app.
