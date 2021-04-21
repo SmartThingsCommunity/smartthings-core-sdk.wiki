@@ -56,7 +56,7 @@ You can find additional information about devices [here.](https://smartthings.de
 
 * **getComponentState** - Get the attribute values of the specified component of the device.  **Deprecated** use **getComponentStatus()** instead.
 
-* **getCapabilityState** - Gets the attribute values of the specified component capability.  **Deprecated** use **getCapabilityState()** instead.
+* **getCapabilityState** - Gets the attribute values of the specified component capability.  **Deprecated** use **getCapabilityStatus()** instead.
 
 * **postCommands** - Sends the specified command to the device.  **Deprecated** use **executeCommand()** instead.
 
