@@ -1,4 +1,4 @@
-SmartApps may schedule future executions using the [Scheduling API](https://smartthings.developer.samsung.com/docs/api-ref/st-api.html#tag/schedules).
+SmartApps may schedule future executions using the [Scheduling API](https://developer.smartthings.com/docs/connected-services/scheduling).
 
 Two types of scheduled executions are supported:
 
@@ -7,7 +7,7 @@ Two types of scheduled executions are supported:
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/schedules.ts#L79)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/schedules.ts#L80)
 
 * **list** - Returns a list of schedules for an installed app.  **Requires** installedAppId UUID of the installed app.  If the client is configured with an installed app ID then this parameter is not needed.
 
