@@ -1,9 +1,9 @@
-Operations to change the current **mode** of a location. You can manage the mode as a part of the Rules API.  You can see more information about the Rules API [here.](https://smartthings.developer.samsung.com/docs/rules/overview.html)
+Operations to change the current **mode** of a location. You can manage the mode as a part of the Rules API.  You can see more information about the Rules API [here.](https://developer.smartthings.com/docs/api/public#tag/Rules)
 
 
 ## Functions
 
-**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/locations.ts#L33)
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/locations.ts#L141)
 
 * **list** - Returns a list of all locations accessible by the user.
 
