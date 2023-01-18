@@ -2,7 +2,7 @@ Custom capabilities are defined by the developer.  A custom capability consists 
 
 ## Functions
 
-**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/capabilities.ts#L578)
+**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/capabilities.ts#L763)
 
 * **list** - Get a list of custom capabilities.  **Requires** the namespace to be checked.
 
