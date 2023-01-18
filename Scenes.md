@@ -4,11 +4,11 @@ Scenes are different from Automations. For example, an Automation can be configu
 
 On the other hand a Scene can be configured as "Turn on my living room light, turn off my bedroom light, turn on my kitchen light, and set the brightness level and pick this color," and this Scene will set these devices instantly as soon as the Scene is activated.
 
-Scenes do not have triggers; Automations do. Moreover, a Scene can be used as a part of an Automation. See [Scenes in the SmartThings app](https://support.smartthings.com/hc/en-us/articles/115002056363-Scenes-in-the-Samsung-Connect-app).
+Scenes do not have triggers; Automations do. Moreover, a Scene can be used as a part of an Automation. Find out more about Scenes [here](https://developer.smartthings.com/docs/automations/scenes).
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/scenes.ts#L56)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/scenes.ts#L56)
 
 * **list** - Returns a list of scenes filtered by the specified options.  If a location ID is included in the options or the client has been configured with a location ID, then only the scenes in that location are returned.  If there is no locationId configured or specified, then the scenes in all locations accessible to the principal are returned.  **Optional** options parameter for filtering the location Id.
 
