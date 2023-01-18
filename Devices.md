@@ -7,11 +7,11 @@ There are three kinds of devices that are supported on the SmartThings ecosystem
 5. Test your device.
 6. Publish your device to make it available on the SmartThings app.
 
-You can find additional information about devices [here.](https://smartthings.developer.samsung.com/docs/devices/device-basics.html)
+You can find additional information about devices [here.](https://developer.smartthings.com/docs/devices/device-basics)
 
 ## Functions
 
-**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/devices.ts#L212)
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/devices.ts#L658)
 
 * **list** - Returns a list of device matching the query options or all devices accessible by the user if no options are specified.  **Options** for the query are capability, capabilities, locationId, deviceId.  These can be single values or arrays.
 
