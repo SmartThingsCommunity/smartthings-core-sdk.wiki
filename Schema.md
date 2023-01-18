@@ -1,4 +1,4 @@
-The [SmartThings Schema](https://smartthings.developer.samsung.com/docs/devices/smartthings-schema/schema-basics.html) is a specification for use in a cloud-connected device integration. It does not require using the SmartThings API.
+The [SmartThings Schema](https://developer.smartthings.com/docs/devices/cloud-connected/st-schema) is a specification for use in a cloud-connected device integration. It does not require using the SmartThings API.
 
 SmartThings Schema recognizes three interaction types.
 
@@ -8,7 +8,7 @@ SmartThings Schema recognizes three interaction types.
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/schema.ts#L220)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/schema.ts#L244)
 
 * **list** - Returns a list of all ST Schema C2C connectors belonging to the user.  
 
