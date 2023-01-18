@@ -2,7 +2,7 @@ Apps are installed by users and these operations are not explicitly called, but 
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/installedapps.ts#L331)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/installedapps.ts#L331)
 
 * **list** - Returns a list of installed app instances matching the query options or all instances accessible by the user if no options are specified.  Query options are locationId, installedAppStatus, installedAppType, deviceId.  Options can be single values or arrays.
 
