@@ -13,7 +13,7 @@ Be aware of the following requirements:
 * A Location can have up to 200 devices.
 * The SmartThings app creates the "My home" Location by default.
 
-Find more information about Locations [here.](https://smartthings.developer.samsung.com/docs/locations/locations-overview.html)
+Find more information about Locations [here.](https://developer.smartthings.com/docs/getting-started/architecture-of-smartthings#locations)
 
 This article explains how your integration can use our API to create and manage Locations.
 
@@ -21,7 +21,7 @@ The **Locations** endpoint supports the following commands:
 
 ## Functions
  
-**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/locations.ts#L33)
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/locations.ts#L141)
 
 * **list** - Returns a list of all locations accessible by the user.
 
