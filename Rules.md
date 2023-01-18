@@ -1,4 +1,4 @@
-The [Rules API](https://smartthings.developer.samsung.com/docs/rules/overview.html) enables the developer to create automations, both simple and complex, that can operate on the SmartThings cloud. In a future release of the API, local execution of rules on the SmartThings hub will be supported, making rules a great choice for those looking to create fast, stable and secure automations.
+The [Rules API](https://developer.smartthings.com/docs/automations/rules) enables the developer to create automations, both simple and complex, that can operate on the SmartThings cloud. In a future release of the API, local execution of rules on the SmartThings hub will be supported, making rules a great choice for those looking to create fast, stable and secure automations.
 
 Using the Rules API the developer can create automations such as:
 
@@ -10,7 +10,7 @@ Using the Rules API the developer can create automations such as:
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/rules.ts#L275)
+**Note:** The list of functions can be found [here.](hhttps://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/rules.ts#L351)
 
 * **list** - List the rules for a location and the access token principal. The principal is the user in the case of a Personal Access Token (PAT) or the installed app in the case of a SmartApp token.  The rules belonging to one principal cannot see the rules belonging to another principal.  **Requires** the location UUID for the location.  If the client is configured with a location ID this parameter can be omitted.
 
