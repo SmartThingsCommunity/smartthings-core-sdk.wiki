@@ -2,11 +2,11 @@ SmartApps may create subscriptions to events for authorized devices. When the su
 
 For example, an app may wish to be notified when a configured motion sensor detects motion, when a light is turned on, or when a refrigerator door is opened.
 
-A SmartApp creates subscriptions using the Subscriptions API.
+A SmartApp creates subscriptions using the [Subscriptions API](https://developer.smartthings.com/docs/connected-services/subscriptions).
 
 ## Functions 
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/subscriptions.ts#L213)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/subscriptions.ts#L213)
 
 * **list** - Returns a list of all the subscriptions for an installed app.  **Optional** the installedAppId UUID of the installed app.  
 
