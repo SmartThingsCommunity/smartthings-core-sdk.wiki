@@ -2,17 +2,17 @@ You can develop a SmartApp either to integrate a cloud-connected device into Sma
 
 ## Cloud Connected Devices
 
-A cloud-connected device communicates to SmartThings Cloud through a third-party cloud and a Cloud Connector.  A SmartApp Connector is typically used for implementing certain advanced features or customizing your device onboarding UX.  You can see more information about Cloud connected devices [here.](https://smartthings.developer.samsung.com/docs/devices/smartapp/smartapp-connector.html)
+A cloud-connected device communicates to SmartThings Cloud through a third-party cloud and a Cloud Connector.  A SmartApp Connector is typically used for implementing certain advanced features or customizing your device onboarding UX.  You can see more information about Cloud connected devices [here.](https://developer.smartthings.com/docs/devices/cloud-connected/get-started)
 
 ## Automations
 
-Automations allow a user to control their SmartThings ecosystem without manual intervention. An example of an Automation is a WebHook or AWS Lambda function that uses the SmartThings REST API to control and get status notifications from SmartThings devices.  You can learn more about Automations [here.](https://smartthings.developer.samsung.com/docs/smartapps/automation.html)
+Automations allow a user to control their SmartThings ecosystem without manual intervention. An example of an Automation is a WebHook or AWS Lambda function that uses the SmartThings REST API to control and get status notifications from SmartThings devices.  You can learn more about Automations [here.](https://developer.smartthings.com/docs/automations/getting-started-with-automations)
 
 The **Apps** endpoint supports the following commands:
 
 ## Functions
 
-**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/apps.ts#L203)
+**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/apps.ts#L267)
 
 * **list** - Returns a list of all apps belonging to the user.
 
