@@ -2,11 +2,11 @@ A device profile contains the components, capabilities, and metadata (ID, name, 
 
 Cloud-connected devices using a SmartApp Connector require a device profile.
 
-You can create a device profile in Developer Workspace and associate it with an integration. You can then communicate to the device by referring to its device profile.  You can see more information [here.](https://smartthings.developer.samsung.com/docs/devices/device-basics.html)
+You can create a device profile in Developer Workspace and associate it with an integration. You can then communicate to the device by referring to its device profile.  You can see more information [here.](https://developer.smartthings.com/docs/devices/device-profiles)
 
 ## Functions
 
-**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/deviceprofiles.ts#L46)
+**Note:** The list of functions can also be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/deviceprofiles.ts#L93)
 
 * **list** - List all the device profiles belonging to the user.
 
