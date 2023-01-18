@@ -2,7 +2,7 @@ Operations to query for and subscribe to location service data, currently consis
 
 ## Functions
 
-**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/services.ts#L499)
+**Note:** The list of functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/services.ts#L499)
 
 * **getLocationServiceInfo** - Returns the location's city, latitude, longitude, and list of locations service subscriptions.  **Requires** locationId UUID of the location.   If the client is configured with a location ID this parameter can be omitted.  
 
