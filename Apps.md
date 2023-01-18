@@ -12,7 +12,7 @@ The **Apps** endpoint supports the following commands:
 
 ## Functions
 
-**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/master/src/endpoint/apps.ts#L267)
+**Note:** The code for these functions can be found [here.](https://github.com/SmartThingsCommunity/smartthings-core-sdk/blob/main/src/endpoint/apps.ts#L267)
 
 * **list** - Returns a list of all apps belonging to the user.
 
